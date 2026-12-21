@@ -1,0 +1,4 @@
+-- Optional visit table is already included in schema.sql.
+-- Use this file only as documentation for the expected workflow:
+-- pending -> confirmed -> completed
+-- pending -> rejected

@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../../includes/auth.php';verify_csrf();$id=(int)($_GET['id']??0);db()->prepare("DELETE FROM properties WHERE id=?")->execute([$id]);flash('success','Property deleted successfully.');redirect('admin/properties/index.php');

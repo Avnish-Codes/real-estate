@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^\.git - [F,L]
+<FilesMatch "^(composer\.json|composer\.lock|\.env|README\.md)$">
+    Require all denied
+</FilesMatch>

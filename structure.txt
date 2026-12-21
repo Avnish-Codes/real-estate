@@ -1,0 +1,102 @@
+Folder PATH listing for volume Windows-SSD
+Volume serial number is CCE9-6C8A
+C:.
+|   .htaccess
+|   about.php
+|   contact.php
+|   dashboard.php
+|   favorite.php
+|   index.php
+|   inquiry.php
+|   login.php
+|   logout.php
+|   properties.php
+|   property-details.php
+|   README.md
+|   register.php
+|   services.php
+|   structure.txt
+|   visit.php
+|   
++---admin
+|   |   dashboard.php
+|   |   inquiries.php
+|   |   login.php
+|   |   logout.php
+|   |   messages.php
+|   |   settings.php
+|   |   test.php
+|   |   users.php
+|   |   visits.php
+|   |   
+|   +---agents
+|   |       create.php
+|   |       index.php
+|   |       
+|   +---blogs
+|   |       index-old.php
+|   |       server-check.php
+|   |       verify.php
+|   |       
+|   +---bolgs
+|   |   |   create.php
+|   |   |   delete.php
+|   |   |   edit.php
+|   |   |   index.php
+|   |   |   sex.php
+|   |   |   
+|   |   \---Movies
+|   |           Chumbak.S01E01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv
+|   |           Chumbak.S01E02.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv
+|   |           
+|   +---includes
+|   |       footer.php
+|   |       header.php
+|   |       
+|   \---properties
+|           create.php
+|           delete.php
+|           edit.php
+|           index.php
+|           
++---assets
+|   +---css
+|   |       app.css
+|   |       
+|   +---images
+|   |       favicon.svg
+|   |       hero.svg
+|   |       
+|   \---js
+|           app.js
+|           
++---config
+|       config.php
+|       database.php
+|       
++---database
+|       schema.sql
+|       seed.php
+|       visit.sql
+|       
++---includes
+|       auth.php
+|       footer.php
+|       functions.php
+|       header.php
+|       navbar.php
+|       property-card.php
+|       
+\---uploads
+    |   .htaccess
+    |   
+    +---agents
+    |       .gitkeep
+    |       
+    +---blogs
+    |       .gitkeep
+    |       
+    \---properties
+            .gitkeep
+            fb189fcbb619908ddd5a8da4687333ad.png
+            

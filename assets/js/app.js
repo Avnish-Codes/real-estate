@@ -1,0 +1,2 @@
+document.addEventListener('click',e=>{const b=e.target.closest('[data-confirm]');if(b&&!confirm(b.dataset.confirm))e.preventDefault()});
+document.querySelectorAll('.favorite-btn').forEach(btn=>btn.addEventListener('click',async()=>{const fd=new FormData();fd.append('property_id',btn.dataset.id);fd.append('_csrf',document.querySelector('meta[name="csrf"]')?.content||'');const r=await fetch('favorite.php',{method:'POST',body:fd});const j=await r.json();if(j.login) location.href='login.php';else if(j.ok){btn.classList.toggle('text-danger');btn.innerHTML=j.favorited?'♥':'♡'}}));
